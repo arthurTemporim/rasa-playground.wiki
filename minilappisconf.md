@@ -40,8 +40,32 @@
 
 ### Training the bot
 
+* NLU
+
+`python -m rasa_nlu.train -c nlu_config.yml --data nlu.md -o models --fixed_model_name nlu --project current --verbose`
+
+* Core
+
+`python -m rasa_core.train -d domain.yml -s stories.md -o models/dialogue`
+
 ### Using the bot
+
+* Show example using API
+
+`python -m rasa_core.run --enable_api -d models/dialogue/ -u models/current/nlu/`
 
 ### What happens inside RASA
 
+* Show output json
+
+[Json](https://github.com/arthurTemporim/rasa_playground/wiki/log.json)
+
+* Show debug mode
+
+`python -m rasa_core.run -d models/dialogue/ -u models/current/nlu/ --debug`
+
 ### Analyzing the bot
+
+* [dashbot](https://www.dashbot.io/)
+* [botanalytics](https://botanalytics.co/)
+* Is that enough?
