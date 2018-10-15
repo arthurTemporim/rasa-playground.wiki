@@ -1,0 +1,1413 @@
+{
+    "events": [
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616161.0058672
+        },
+        {
+            "event": "user",
+            "input_channel": "rest",
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.946114182472229,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.946114182472229,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.05799376964569092,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.030542898923158646,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.016143128275871277,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hi"
+            },
+            "text": "hi",
+            "timestamp": 1539616161.0500376
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616161.1350484
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616161.1350574
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616161.136885
+        },
+        {
+            "event": "user",
+            "input_channel": "rest",
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.0,
+                    "name": null
+                },
+                "intent_ranking": [],
+                "text": "fine"
+            },
+            "text": "fine",
+            "timestamp": 1539616163.0201268
+        },
+        {
+            "event": "action",
+            "name": "action_default_fallback",
+            "timestamp": 1539616163.0221825
+        },
+        {
+            "event": "rewind",
+            "timestamp": 1539616163.0221872
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616163.0245585
+        },
+        {
+            "event": "user",
+            "input_channel": "rest",
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.927601158618927,
+                    "name": "mood_great"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.927601158618927,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.050024498254060745,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    }
+                ],
+                "text": "good"
+            },
+            "text": "good",
+            "timestamp": 1539616165.5805717
+        },
+        {
+            "event": "action",
+            "name": "utter_happy",
+            "timestamp": 1539616165.5866253
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Great carry on!",
+            "timestamp": 1539616165.586651
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616165.5941985
+        },
+        {
+            "event": "user",
+            "input_channel": "rest",
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.9682478904724121,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.9682478904724121,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.013629075139760971,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.01316642202436924,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.008676685392856598,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hello"
+            },
+            "text": "hello",
+            "timestamp": 1539616168.5266368
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616168.533473
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616168.5335069
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616168.5403724
+        },
+        {
+            "event": "user",
+            "input_channel": "rest",
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.9769839644432068,
+                    "name": "mood_unhappy"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.9769839644432068,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.04387342184782028,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.018385667353868484,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    }
+                ],
+                "text": "bad"
+            },
+            "text": "bad",
+            "timestamp": 1539616171.0303195
+        },
+        {
+            "event": "action",
+            "name": "utter_cheer_up",
+            "timestamp": 1539616171.0371041
+        },
+        {
+            "data": {
+                "attachment": "https://i.imgur.com/nGF1K8f.jpg",
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Here is something to cheer you up:",
+            "timestamp": 1539616171.0371299
+        },
+        {
+            "event": "action",
+            "name": "utter_did_that_help",
+            "timestamp": 1539616171.0457618
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Did that help you?",
+            "timestamp": 1539616171.0458043
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616171.0512297
+        },
+        {
+            "event": "user",
+            "input_channel": "rest",
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.951317310333252,
+                    "name": "mood_deny"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.951317310333252,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.09841233491897583,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.02066299505531788,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    }
+                ],
+                "text": "no"
+            },
+            "text": "no",
+            "timestamp": 1539616173.6430333
+        },
+        {
+            "event": "action",
+            "name": "utter_goodbye",
+            "timestamp": 1539616173.6530037
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Bye",
+            "timestamp": 1539616173.653034
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616173.6600797
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.946114182472229,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.946114182472229,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.05799376964569092,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.030542898923158646,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.016143128275871277,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hi"
+            },
+            "text": "hi",
+            "timestamp": 1539616200.0153415
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616200.0167978
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616200.0168045
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.0179105
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.927601158618927,
+                    "name": "mood_great"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.927601158618927,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.050024498254060745,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    }
+                ],
+                "text": "good"
+            },
+            "text": "good",
+            "timestamp": 1539616200.0218256
+        },
+        {
+            "event": "action",
+            "name": "utter_happy",
+            "timestamp": 1539616200.023324
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Great carry on!",
+            "timestamp": 1539616200.0233297
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.024509
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.946114182472229,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.946114182472229,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.05799376964569092,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.030542898923158646,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.016143128275871277,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hi"
+            },
+            "text": "hi",
+            "timestamp": 1539616200.0282505
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616200.0298054
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616200.0298133
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.031598
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.9769839644432068,
+                    "name": "mood_unhappy"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.9769839644432068,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.04387342184782028,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.018385667353868484,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    }
+                ],
+                "text": "bad"
+            },
+            "text": "bad",
+            "timestamp": 1539616200.0353193
+        },
+        {
+            "event": "action",
+            "name": "utter_cheer_up",
+            "timestamp": 1539616200.0369556
+        },
+        {
+            "data": {
+                "attachment": "https://i.imgur.com/nGF1K8f.jpg",
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Here is something to cheer you up:",
+            "timestamp": 1539616200.0369623
+        },
+        {
+            "event": "action",
+            "name": "utter_did_that_help",
+            "timestamp": 1539616200.038277
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Did that help you?",
+            "timestamp": 1539616200.038283
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.039512
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.943718433380127,
+                    "name": "mood_affirm"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.943718433380127,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.07982643693685532,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "yes"
+            },
+            "text": "yes",
+            "timestamp": 1539616200.0434585
+        },
+        {
+            "event": "action",
+            "name": "utter_happy",
+            "timestamp": 1539616200.0452793
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Great carry on!",
+            "timestamp": 1539616200.0452862
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.0467145
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.946114182472229,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.946114182472229,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.05799376964569092,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.030542898923158646,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.016143128275871277,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hi"
+            },
+            "text": "hi",
+            "timestamp": 1539616200.0512292
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616200.0529766
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616200.0529835
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.0543084
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.9769839644432068,
+                    "name": "mood_unhappy"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.9769839644432068,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.04387342184782028,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.018385667353868484,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    }
+                ],
+                "text": "bad"
+            },
+            "text": "bad",
+            "timestamp": 1539616200.0582094
+        },
+        {
+            "event": "action",
+            "name": "utter_cheer_up",
+            "timestamp": 1539616200.0603547
+        },
+        {
+            "data": {
+                "attachment": "https://i.imgur.com/nGF1K8f.jpg",
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Here is something to cheer you up:",
+            "timestamp": 1539616200.0603647
+        },
+        {
+            "event": "action",
+            "name": "utter_did_that_help",
+            "timestamp": 1539616200.0621164
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Did that help you?",
+            "timestamp": 1539616200.062123
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.0637567
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.951317310333252,
+                    "name": "mood_deny"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.951317310333252,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.09841233491897583,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.02066299505531788,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    }
+                ],
+                "text": "no"
+            },
+            "text": "no",
+            "timestamp": 1539616200.0676033
+        },
+        {
+            "event": "action",
+            "name": "utter_goodbye",
+            "timestamp": 1539616200.0694895
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Bye",
+            "timestamp": 1539616200.069496
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616200.0709505
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.946114182472229,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.946114182472229,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.05799376964569092,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.030542898923158646,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.016143128275871277,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hi"
+            },
+            "text": "hi",
+            "timestamp": 1539616223.9554455
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616223.9577925
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616223.9577994
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616223.959584
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.927601158618927,
+                    "name": "mood_great"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.927601158618927,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.050024498254060745,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    }
+                ],
+                "text": "good"
+            },
+            "text": "good",
+            "timestamp": 1539616223.9638507
+        },
+        {
+            "event": "action",
+            "name": "utter_happy",
+            "timestamp": 1539616223.9657872
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Great carry on!",
+            "timestamp": 1539616223.9657938
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616223.9672809
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.946114182472229,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.946114182472229,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.05799376964569092,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.030542898923158646,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.016143128275871277,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hi"
+            },
+            "text": "hi",
+            "timestamp": 1539616223.9712598
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616223.9735754
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616223.9735835
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616223.9751613
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.9769839644432068,
+                    "name": "mood_unhappy"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.9769839644432068,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.04387342184782028,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.018385667353868484,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    }
+                ],
+                "text": "bad"
+            },
+            "text": "bad",
+            "timestamp": 1539616223.9792333
+        },
+        {
+            "event": "action",
+            "name": "utter_cheer_up",
+            "timestamp": 1539616223.9812963
+        },
+        {
+            "data": {
+                "attachment": "https://i.imgur.com/nGF1K8f.jpg",
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Here is something to cheer you up:",
+            "timestamp": 1539616223.9813025
+        },
+        {
+            "event": "action",
+            "name": "utter_did_that_help",
+            "timestamp": 1539616223.983158
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Did that help you?",
+            "timestamp": 1539616223.983165
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616223.9848266
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.943718433380127,
+                    "name": "mood_affirm"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.943718433380127,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.07982643693685532,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "yes"
+            },
+            "text": "yes",
+            "timestamp": 1539616223.9892771
+        },
+        {
+            "event": "action",
+            "name": "utter_happy",
+            "timestamp": 1539616223.9918985
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Great carry on!",
+            "timestamp": 1539616223.991907
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616223.9937367
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.946114182472229,
+                    "name": "greet"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.946114182472229,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.05799376964569092,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.030542898923158646,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.016143128275871277,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    }
+                ],
+                "text": "hi"
+            },
+            "text": "hi",
+            "timestamp": 1539616223.9977074
+        },
+        {
+            "event": "action",
+            "name": "utter_greet",
+            "timestamp": 1539616224.000359
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Hey! How are you?",
+            "timestamp": 1539616224.0003676
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616224.0023978
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.9769839644432068,
+                    "name": "mood_unhappy"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.9769839644432068,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.04387342184782028,
+                        "name": "goodbye"
+                    },
+                    {
+                        "confidence": 0.018385667353868484,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_affirm"
+                    }
+                ],
+                "text": "bad"
+            },
+            "text": "bad",
+            "timestamp": 1539616224.0064466
+        },
+        {
+            "event": "action",
+            "name": "utter_cheer_up",
+            "timestamp": 1539616224.0091233
+        },
+        {
+            "data": {
+                "attachment": "https://i.imgur.com/nGF1K8f.jpg",
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Here is something to cheer you up:",
+            "timestamp": 1539616224.0091362
+        },
+        {
+            "event": "action",
+            "name": "utter_did_that_help",
+            "timestamp": 1539616224.011173
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Did that help you?",
+            "timestamp": 1539616224.0111797
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616224.012959
+        },
+        {
+            "event": "user",
+            "input_channel": null,
+            "parse_data": {
+                "entities": [],
+                "intent": {
+                    "confidence": 0.951317310333252,
+                    "name": "mood_deny"
+                },
+                "intent_ranking": [
+                    {
+                        "confidence": 0.951317310333252,
+                        "name": "mood_deny"
+                    },
+                    {
+                        "confidence": 0.09841233491897583,
+                        "name": "mood_affirm"
+                    },
+                    {
+                        "confidence": 0.02066299505531788,
+                        "name": "greet"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_great"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "mood_unhappy"
+                    },
+                    {
+                        "confidence": 0.0,
+                        "name": "goodbye"
+                    }
+                ],
+                "text": "no"
+            },
+            "text": "no",
+            "timestamp": 1539616224.016999
+        },
+        {
+            "event": "action",
+            "name": "utter_goodbye",
+            "timestamp": 1539616224.0197406
+        },
+        {
+            "data": {
+                "attachment": null,
+                "buttons": null,
+                "elements": null
+            },
+            "event": "bot",
+            "text": "Bye",
+            "timestamp": 1539616224.0197496
+        },
+        {
+            "event": "action",
+            "name": "action_listen",
+            "timestamp": 1539616224.0219703
+        }
+    ],
+    "followup_action": null,
+    "latest_event_time": 1539616224.0219703,
+    "latest_input_channel": null,
+    "latest_message": {
+        "entities": [],
+        "intent": {
+            "confidence": 0.951317310333252,
+            "name": "mood_deny"
+        },
+        "intent_ranking": [
+            {
+                "confidence": 0.951317310333252,
+                "name": "mood_deny"
+            },
+            {
+                "confidence": 0.09841233491897583,
+                "name": "mood_affirm"
+            },
+            {
+                "confidence": 0.02066299505531788,
+                "name": "greet"
+            },
+            {
+                "confidence": 0.0,
+                "name": "mood_great"
+            },
+            {
+                "confidence": 0.0,
+                "name": "mood_unhappy"
+            },
+            {
+                "confidence": 0.0,
+                "name": "goodbye"
+            }
+        ],
+        "text": "no"
+    },
+    "paused": false,
+    "sender_id": "default",
+    "slots": {}
+}
