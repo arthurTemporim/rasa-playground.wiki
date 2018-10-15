@@ -42,6 +42,6 @@
 
 ### Using the bot
 
-### Analyzing the bot
-
 ### What happens inside RASA
+
+### Analyzing the bot
