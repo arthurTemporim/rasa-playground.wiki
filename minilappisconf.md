@@ -69,3 +69,9 @@
 * [dashbot](https://www.dashbot.io/)
 * [botanalytics](https://botanalytics.co/)
 * Is that enough?
+
+### Next steps
+
+* How NLU works
+* How core works
+* How analyze
